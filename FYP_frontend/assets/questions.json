@@ -1,0 +1,279 @@
+[
+  {
+    "id": "1",
+    "category": "Openness to Experience",
+    "explain":"(Associated with creativity, curiosity, and willingness to explore new experiences.)",
+    "text": "I enjoy trying new activities that challenge my thinking.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {"id": "2",
+    "category": "Openness to Experience",
+    "explain":"(Associated with creativity, curiosity, and willingness to explore new experiences.)",
+    "text": "I often come up with unique solutions to problems.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+  {"id": "3",
+    "category": "Openness to Experience",
+    "explain":"(Associated with creativity, curiosity, and willingness to explore new experiences.)",
+    "text": "I enjoy art, music, or literature that provokes deep thought.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+  {"id": "4",
+    "category": "Openness to Experience",
+    "explain":"(Associated with creativity, curiosity, and willingness to explore new experiences.)",
+    "text": "I seek out new adventures and experiences",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+  {"id": "5",
+    "category": "Openness to Experience",
+    "explain":"(Associated with creativity, curiosity, and willingness to explore new experiences.)",
+    "text": "I like to think about abstract or philosophical ideas.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+  {"id": "6",
+    "category": "Extraversion",
+    "explain":"(Indicates sociability, energy, and assertiveness.)",
+    "text": "I feel energized when I am around other people.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+  {"id": "7",
+    "category": "Extraversion",
+    "explain":"(Indicates sociability, energy, and assertiveness.)",
+    "text": "I enjoy being the center of attention in social situations.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "8",
+    "category": "Extraversion",
+    "explain":"(Indicates sociability, energy, and assertiveness.)",
+    "text": "I find it easy to start conversations with strangers.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "9",
+    "category": "Extraversion",
+    "explain":"(Indicates sociability, energy, and assertiveness.)",
+    "text": "I prefer spending time with others rather than being alone.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "10",
+    "category": "Extraversion",
+    "explain":"(Indicates sociability, energy, and assertiveness.)",
+    "text": "I often speak enthusiastically in group settings.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "11",
+    "category": "Agreeableness",
+    "explain":"(Represents kindness, trust, and cooperation.)",
+    "text": "I try to see things from other people’s perspectives.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "12",
+    "category": "Agreeableness",
+    "explain":"(Represents kindness, trust, and cooperation.)",
+    "text": "I am willing to help others, even if it’s inconvenient for me.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "13",
+    "category": "Agreeableness",
+    "explain":"(Represents kindness, trust, and cooperation.)",
+    "text": "I trust that most people have good intentions",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "14",
+    "category": "Agreeableness",
+    "explain":"(Represents kindness, trust, and cooperation.)",
+    "text": "I avoid conflicts and try to maintain harmony.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "15",
+    "category": "Agreeableness",
+    "explain":"(Represents kindness, trust, and cooperation.)",
+    "text": "I feel compassion for those who are less fortunate than me.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "16",
+    "category": "Conscientiousness",
+    "explain":"(Relates to organization, dependability, and self-discipline.)",
+    "text": "I am highly organized and keep my tasks in order.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "17",
+    "category": "Conscientiousness",
+    "explain":"(Relates to organization, dependability, and self-discipline.)",
+    "text": "I follow through on my commitments and responsibilities.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "18",
+    "category": "Conscientiousness",
+    "explain":"(Relates to organization, dependability, and self-discipline.)",
+    "text": "I plan ahead rather than acting on impulse.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "19",
+    "category": "Conscientiousness",
+    "explain":"(Relates to organization, dependability, and self-discipline.)",
+    "text": "I pay attention to details and try to avoid making mistakes.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "20",
+    "category": "Conscientiousness",
+    "explain":"(Relates to organization, dependability, and self-discipline.)",
+    "text": "I work hard to achieve my goals.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "21",
+    "category": "Neuroticism",
+    "explain":"(Associated with emotional stability and stress management.)",
+    "text": "I often feel anxious or stressed about small things.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "22",
+    "category": "Neuroticism",
+    "explain":"(Associated with emotional stability and stress management.)",
+    "text": "I frequently experience mood swings or emotional ups and downs.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "23",
+    "category": "Neuroticism",
+    "explain":"(Associated with emotional stability and stress management.)",
+    "text": "I tend to overthink situations and worry about the future.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "24",
+    "category": "Neuroticism",
+    "explain":"(Associated with emotional stability and stress management.)",
+    "text": "I find it hard to stay calm under pressure.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]},
+    {"id": "25",
+    "category": "Neuroticism",
+    "explain":"(Associated with emotional stability and stress management.)",
+    "text": "I often feel self-conscious or insecure in social situations.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither Disagree nor Agree",
+      "Agree",
+      "Strongly Agree"
+    ]}
+]
